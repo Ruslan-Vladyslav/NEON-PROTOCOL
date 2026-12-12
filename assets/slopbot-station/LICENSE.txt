@@ -1,0 +1,17 @@
+Slopbot Pixel Quest – Sci-fi Station Interiors (Vol. 16)
+Copyright (c) 2026 Slopbot
+
+LICENCE - free for personal and commercial use
+You MAY:
+  - use this pack in any game, app, prototype, video, stream overlay or print
+    project, free or commercial, as many projects as you like;
+  - edit, recolour, resize and combine it with your own art.
+You MAY NOT:
+  - resell, redistribute or re-upload the assets (original or modified) as a
+    stand-alone asset pack, or inside another asset pack/bundle;
+  - claim you created the original artwork;
+  - use them to train machine-learning models.
+Credit is NOT required, but appreciated: "Art by Slopbot" with a link to https://shinebigbrightsales.itch.io (shopfront: https://bigslopbot.com)
+The assets are provided "as is" without warranty of any kind.
+All artwork was drawn from original pixel maps and procedural code; it is not
+generative-AI output and contains no third-party artwork.

@@ -1,0 +1,126 @@
+{
+ "pack": "Slopbot Pixel Quest \u2013 Sci-fi Station Interiors (Vol. 16)",
+ "anim": {
+  "door_sliding": {
+   "frames": [
+    "anim/door_sliding_00.png",
+    "anim/door_sliding_01.png",
+    "anim/door_sliding_02.png",
+    "anim/door_sliding_03.png"
+   ],
+   "frame_ms": 70,
+   "size": [
+    32,
+    32
+   ]
+  },
+  "console": {
+   "frames": [
+    "anim/console_00.png",
+    "anim/console_01.png",
+    "anim/console_02.png",
+    "anim/console_03.png"
+   ],
+   "frame_ms": 200,
+   "size": [
+    16,
+    16
+   ]
+  },
+  "terminal": {
+   "frames": [
+    "anim/terminal_00.png",
+    "anim/terminal_01.png",
+    "anim/terminal_02.png",
+    "anim/terminal_03.png"
+   ],
+   "frame_ms": 250,
+   "size": [
+    16,
+    16
+   ]
+  },
+  "reactor_core": {
+   "frames": [
+    "anim/reactor_core_00.png",
+    "anim/reactor_core_01.png",
+    "anim/reactor_core_02.png",
+    "anim/reactor_core_03.png"
+   ],
+   "frame_ms": 140,
+   "size": [
+    32,
+    32
+   ]
+  },
+  "warning_light": {
+   "frames": [
+    "anim/warning_light_00.png",
+    "anim/warning_light_01.png"
+   ],
+   "frame_ms": 400,
+   "size": [
+    16,
+    16
+   ]
+  },
+  "cryo_pod": {
+   "frames": [
+    "anim/cryo_pod_00.png",
+    "anim/cryo_pod_01.png",
+    "anim/cryo_pod_02.png",
+    "anim/cryo_pod_03.png"
+   ],
+   "frame_ms": 220,
+   "size": [
+    16,
+    32
+   ]
+  },
+  "wall_window": {
+   "frames": [
+    "anim/wall_window_00.png",
+    "anim/wall_window_01.png",
+    "anim/wall_window_02.png",
+    "anim/wall_window_03.png"
+   ],
+   "frame_ms": 300,
+   "size": [
+    16,
+    16
+   ]
+  }
+ },
+ "props": {
+  "crate": "props/crate.png",
+  "crate_stack": "props/crate_stack.png",
+  "barrel_fuel": "props/barrel_fuel.png",
+  "pipe_h": "props/pipe_h.png",
+  "pipe_v": "props/pipe_v.png",
+  "pipe_corner": "props/pipe_corner.png",
+  "vent": "props/vent.png",
+  "chair": "props/chair.png",
+  "table": "props/table.png",
+  "bunk": "props/bunk.png",
+  "plant": "props/plant.png",
+  "locker": "props/locker.png",
+  "medkit": "props/medkit.png",
+  "keycard": "props/keycard.png",
+  "battery": "props/battery.png",
+  "toolbox": "props/toolbox.png",
+  "robot_arm": "props/robot_arm.png",
+  "hologram": "props/hologram.png",
+  "cable_floor": "props/cable_floor.png",
+  "sign_exit": "props/sign_exit.png"
+ },
+ "tiles": {
+  "floor_plate_1": "tiles/floor_plate_1.png",
+  "floor_plate_2": "tiles/floor_plate_2.png",
+  "floor_plate_3": "tiles/floor_plate_3.png",
+  "floor_grate": "tiles/floor_grate.png",
+  "floor_hazard": "tiles/floor_hazard.png",
+  "wall": "tiles/wall.png",
+  "wall_panel_light": "tiles/wall_panel_light.png",
+  "wall_vent": "tiles/wall_vent.png"
+ }
+}
